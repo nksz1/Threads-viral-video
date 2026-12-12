@@ -29,9 +29,9 @@ synth theo mood):
 
 | "Sếp dỗi vì nhân viên không rủ đặt nước" — 20.224 like | "Dự án ma: Có người yêu" — 25.945 like | "Sếp t ổng khùng thật rồi" — 10.742 like |
 |---|---|---|
-| ![Sếp dỗi](docs/samples/sep-doi.webp) | ![Dự án ma](docs/samples/du-an-ma.webp) | ![Sếp khùng](docs/samples/sep-khung.webp) |
+| [![Sếp dỗi](docs/samples/sep-doi.webp)](docs/samples/sep-doi.mp4) | [![Dự án ma](docs/samples/du-an-ma.webp)](docs/samples/du-an-ma.mp4) | [![Sếp khùng](docs/samples/sep-khung.webp)](docs/samples/sep-khung.mp4) |
 
-▶️ Xem video mẫu đầy đủ (24s, có tiếng): **[docs/samples/du-an-ma.mp4](docs/samples/du-an-ma.mp4)**
+▶️ **Bấm vào ảnh** để xem video đầy đủ có tiếng (giọng đọc + nhạc nền).
 
 ---
 
