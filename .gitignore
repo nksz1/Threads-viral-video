@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+build/
+dist/
+
+# Output & caches của tool (không đưa lên GitHub)
+output/
+music_cache/
+bg_cache/
+assets/yt_bg/
+user_data/
+.video-review/
+snaptik.vn_*.mp4
+
+# Loop: chỉ giữ 2 script dùng được, còn lại là dữ liệu người dùng
+# (feed_*.json, seen.json, out/ chứa video đã render)
+loop/*
+!loop/fetch_feed.py
+!loop/find_10k.py
