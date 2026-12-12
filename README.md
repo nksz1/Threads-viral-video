@@ -29,7 +29,7 @@ synth theo mood):
 
 | "Sếp dỗi vì nhân viên không rủ đặt nước" — 20.224 like | "Dự án ma: Có người yêu" — 25.945 like | "Sếp t ổng khùng thật rồi" — 10.742 like |
 |---|---|---|
-| ![Sếp dỗi](docs/samples/sep-doi.gif) | ![Dự án ma](docs/samples/du-an-ma.gif) | ![Sếp khùng](docs/samples/sep-khung.gif) |
+| ![Sếp dỗi](docs/samples/sep-doi.webp) | ![Dự án ma](docs/samples/du-an-ma.webp) | ![Sếp khùng](docs/samples/sep-khung.webp) |
 
 ▶️ Xem video mẫu đầy đủ (24s, có tiếng): **[docs/samples/du-an-ma.mp4](docs/samples/du-an-ma.mp4)**
 
@@ -220,7 +220,7 @@ Threads-viral-video/
 ├── HEADLESS.md                           # Tài liệu đầy đủ về chế độ headless
 ├── AGENTS.md                             # Hướng dẫn cho AI agent vận hành tool
 ├── pyproject.toml                        # Khai báo package & dependencies chuẩn PEP 621
-├── docs/samples/                         # GIF preview + MP4 mẫu (video thật đã render)
+├── docs/samples/                         # WebP preview + MP4 mẫu (video thật đã render)
 ├── assets/
 │   ├── sample_media/                     # Kho tài nguyên mẫu (bg_grid, sub_videos, bgm, sfx)
 │   ├── fonts/                            # Font BeVietnamPro (OFL) cho PIL card renderer
